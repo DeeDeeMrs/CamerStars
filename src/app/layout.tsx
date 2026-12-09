@@ -58,7 +58,7 @@ export const metadata: Metadata = {
       "Explore webcam model jobs with CamerStars, including remote and studio opportunities, published commission terms, practical requirements, and partnership information.",
     images: ["/portrait-studio-editorial.jpg"],
   },
-  icons: { icon: "/favicon.jpg" },
+  icons: { icon: "/favicon.png" },
   alternates: { canonical: "/" },
 };
 

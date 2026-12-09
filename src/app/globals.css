@@ -2371,13 +2371,20 @@ img {
   --home-surface: #fff;
   --home-muted: #625a60;
   background: #fbf8f5;
+  font-size: 16px;
 }
 
 .home-grand .home-feature-hero {
   min-height: min(810px, 94svh);
   align-items: center;
-  padding: 145px max(56px, calc((100vw - 1320px) / 2)) 142px;
+  padding: 145px max(40px, calc((100vw - 2040px) / 2)) 142px;
   background: var(--home-dark);
+}
+
+@media (min-width: 901px) {
+  body:has(.home-grand) .header-inner {
+    width: min(100% - 72px, 2040px);
+  }
 }
 
 .home-grand .home-feature-images {
@@ -2397,14 +2404,14 @@ img {
 .home-grand .home-feature-content {
   position: relative;
   z-index: 2;
-  width: min(720px, 70vw);
+  width: min(900px, 70vw);
   margin: 0;
 }
 
 .home-grand .home-feature-content h1 {
-  max-width: 760px;
+  max-width: 900px;
   font-family: var(--font-body), Arial, sans-serif;
-  font-size: clamp(54px, 7.3vw, 98px);
+  font-size: clamp(60px, 7.3vw, 112px);
   font-weight: 800;
   letter-spacing: -0.065em;
   line-height: 0.99;
@@ -2418,14 +2425,23 @@ img {
 .home-grand .home-feature-description {
   max-width: 445px;
   margin-top: 23px;
-  font-size: 15px;
+  font-size: 17px;
   line-height: 1.75;
+}
+
+.home-grand .home-feature-eyebrow,
+.home-grand .eyebrow {
+  font-size: 11px;
 }
 
 .home-grand .home-feature-cta {
   min-height: 56px;
   padding: 0 25px;
-  font-size: 10px;
+  font-size: 12px;
+}
+
+.home-grand .home-feature-link {
+  font-size: 11px;
 }
 
 .home-grand .home-feature-note {
@@ -2501,7 +2517,7 @@ img {
   top: 26px;
   right: 24px;
   color: #c7babe;
-  font-size: 9px;
+  font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.12em;
 }
@@ -2509,7 +2525,7 @@ img {
 .home-benefit strong {
   margin-top: 19px;
   color: var(--ink);
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 750;
 }
 
@@ -2517,7 +2533,7 @@ img {
   max-width: 205px;
   margin-top: 5px;
   color: var(--home-muted);
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.6;
 }
 
@@ -2548,7 +2564,7 @@ img {
 .home-section-nav a {
   position: relative;
   color: #554c51;
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -2581,7 +2597,7 @@ img {
 }
 
 .home-section-inner {
-  width: min(100% - 72px, 1200px);
+  width: min(100% - 72px, 2040px);
   margin: 0 auto;
 }
 
@@ -2607,7 +2623,7 @@ img {
 .home-contact-layout h2 {
   margin: 0;
   font-family: var(--font-body), Arial, sans-serif;
-  font-size: clamp(36px, 5vw, 58px);
+  font-size: clamp(40px, 5vw, 66px);
   font-weight: 800;
   letter-spacing: -0.055em;
   line-height: 1.04;
@@ -2627,7 +2643,7 @@ img {
   max-width: 320px;
   margin: 0 0 5px;
   color: var(--home-muted);
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.7;
 }
 
@@ -2727,7 +2743,7 @@ img {
   min-height: 44px;
   margin: 8px 0 18px;
   color: var(--home-muted);
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.7;
 }
 
@@ -2737,7 +2753,7 @@ img {
   align-items: center;
   gap: 8px;
   color: var(--brand-deep);
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 750;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -2756,7 +2772,7 @@ img {
 .home-grand-parallax {
   min-height: 560px;
   margin-top: 25px;
-  padding: 90px max(36px, calc((100vw - 1200px) / 2));
+  padding: 90px max(36px, calc((100vw - 2040px) / 2));
 }
 
 .home-grand-parallax .home-parallax-media {
@@ -2790,7 +2806,7 @@ img {
 
 .home-grand-parallax-copy h2 {
   color: #fff;
-  font-size: clamp(48px, 7vw, 80px);
+  font-size: clamp(54px, 7vw, 88px);
 }
 
 .home-grand-parallax-copy h2 em {
@@ -2801,7 +2817,7 @@ img {
   max-width: 410px;
   margin: 21px 0 26px;
   color: rgb(255 255 255 / 83%);
-  font-size: 14px;
+  font-size: 16px;
 }
 
 .home-grand-parallax-copy .button {
@@ -2810,7 +2826,7 @@ img {
 
 .home-grand-parallax-caption {
   position: absolute;
-  right: max(36px, calc((100vw - 1200px) / 2));
+  right: max(36px, calc((100vw - 2040px) / 2));
   bottom: 38px;
   color: rgb(255 255 255 / 76%);
   font-size: 9px;
@@ -2834,7 +2850,7 @@ img {
   max-width: 340px;
   margin: 19px 0 22px;
   color: var(--home-muted);
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.8;
 }
 
@@ -2872,7 +2888,7 @@ img {
   display: block;
   margin: 8px 0 20px;
   color: #544a50;
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 750;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -2890,7 +2906,7 @@ img {
 .home-tier p {
   margin: 17px 0 0;
   color: var(--home-muted);
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.65;
 }
 
@@ -2898,7 +2914,7 @@ img {
   grid-column: 1 / -1;
   margin: 3px 0 0;
   color: #746b70;
-  font-size: 11px;
+  font-size: 12px;
 }
 
 .home-start {
@@ -3025,7 +3041,7 @@ img {
 .home-income-copy > p:not(.eyebrow) {
   margin: 17px 0;
   color: rgb(255 255 255 / 78%);
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .home-income-stats {
@@ -3054,14 +3070,14 @@ img {
   display: block;
   margin-top: 7px;
   color: rgb(255 255 255 / 76%);
-  font-size: 9px;
+  font-size: 11px;
   line-height: 1.5;
 }
 
 .home-income-copy .home-income-note {
   margin-top: 17px;
   color: rgb(255 255 255 / 62%);
-  font-size: 10px;
+  font-size: 12px;
 }
 
 .home-faq {
@@ -3079,14 +3095,14 @@ img {
 
 .home-grand .faq-item summary {
   padding: 21px 0;
-  font-size: 14px;
+  font-size: 16px;
 }
 
 .home-grand .faq-answer {
   max-width: 760px;
   padding: 0 20px 20px 0;
   color: var(--home-muted);
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.8;
 }
 
@@ -3095,7 +3111,7 @@ img {
   align-items: center;
   justify-content: space-between;
   gap: 35px;
-  padding: clamp(55px, 7vw, 86px) max(36px, calc((100vw - 1200px) / 2));
+  padding: clamp(55px, 7vw, 86px) max(36px, calc((100vw - 2040px) / 2));
   background: var(--brand);
   color: #fff;
 }
@@ -3116,7 +3132,7 @@ img {
 .home-apply > div > p:last-child {
   margin: 14px 0 0;
   color: rgb(255 255 255 / 84%);
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .home-apply .button {
@@ -3138,7 +3154,7 @@ img {
   max-width: 400px;
   margin-top: 18px;
   color: var(--home-muted);
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.8;
 }
 
@@ -3205,6 +3221,10 @@ img {
 }
 
 @media (max-width: 700px) {
+  .home-grand {
+    font-size: 15px;
+  }
+
   .home-grand .home-feature-hero {
     min-height: max(700px, 95svh);
     padding: 180px 25px 150px;
@@ -3226,12 +3246,12 @@ img {
 
   .home-grand .home-feature-content h1 {
     max-width: 530px;
-    font-size: clamp(48px, 11vw, 74px);
+    font-size: clamp(52px, 11vw, 80px);
   }
 
   .home-grand .home-feature-description {
     max-width: 360px;
-    font-size: 13px;
+    font-size: 14px;
   }
 
   .home-grand .home-feature-controls {
@@ -3271,7 +3291,7 @@ img {
 
   .home-section-nav a {
     flex: 0 0 auto;
-    font-size: 9px;
+    font-size: 10px;
   }
 
   .home-section-nav a::after {
@@ -3297,7 +3317,7 @@ img {
   .home-start-copy h2,
   .home-income-copy h2,
   .home-contact-layout h2 {
-    font-size: clamp(34px, 9vw, 48px);
+    font-size: clamp(36px, 9vw, 52px);
   }
 
   .home-section-heading > p {
@@ -3327,7 +3347,7 @@ img {
   }
 
   .home-grand-parallax-copy h2 {
-    font-size: clamp(43px, 11vw, 63px);
+    font-size: clamp(46px, 11vw, 68px);
   }
 
   .home-grand-parallax-caption {
@@ -4197,7 +4217,7 @@ body:has(.home-redesign) .menu-toggle {
   gap: 12px;
   margin: 30px 0 0;
   color: rgb(255 255 255 / 66%);
-  font-size: 9px;
+  font-size: 10px;
   letter-spacing: 0.07em;
 }
 
@@ -4262,7 +4282,7 @@ body:has(.home-redesign) .menu-toggle {
   background: transparent;
   color: rgb(255 255 255 / 77%);
   cursor: pointer;
-  font-size: 8px;
+  font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -4275,12 +4295,12 @@ body:has(.home-redesign) .menu-toggle {
 .home-feature-scroll {
   position: absolute;
   bottom: 45px;
-  left: max(56px, calc((100vw - 1320px) / 2));
+  left: max(40px, calc((100vw - 2040px) / 2));
   display: inline-flex;
   align-items: center;
   gap: 12px;
   color: rgb(255 255 255 / 75%);
-  font-size: 8px;
+  font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -4302,11 +4322,11 @@ body:has(.home-redesign) .menu-toggle {
 
 .home-feature-caption {
   position: absolute;
-  right: max(56px, calc((100vw - 1320px) / 2));
+  right: max(40px, calc((100vw - 2040px) / 2));
   bottom: 47px;
   color: rgb(255 255 255 / 76%);
   font-family: var(--font-display), Georgia, serif;
-  font-size: 19px;
+  font-size: 21px;
   font-style: italic;
 }
 
@@ -4348,13 +4368,13 @@ body:has(.home-redesign) .menu-toggle {
     top: 76px;
   }
 
-  body:has(.home-redesign) .main-nav.is-open,
-  body:has(.home-redesign) .main-nav.is-open > a:not(.nav-cta),
-  body:has(.home-redesign) .main-nav.is-open .nav-dropdown summary {
+  body:has(.home-redesign):not(:has(.home-feature-hero)) .main-nav.is-open,
+  body:has(.home-redesign):not(:has(.home-feature-hero)) .main-nav.is-open > a:not(.nav-cta),
+  body:has(.home-redesign):not(:has(.home-feature-hero)) .main-nav.is-open .nav-dropdown summary {
     color: var(--ink);
   }
 
-  body:has(.home-redesign) .main-nav.is-open .nav-dropdown summary:hover {
+  body:has(.home-redesign):not(:has(.home-feature-hero)) .main-nav.is-open .nav-dropdown summary:hover {
     color: var(--brand);
   }
 
@@ -4459,6 +4479,11 @@ body:has(.home-feature-hero) .site-header {
   inset: 0 0 auto;
   background: linear-gradient(180deg, rgb(29 24 28 / 58%), transparent);
   color: #fff;
+}
+
+body:has(.page-intro) .site-header:has(.main-nav.is-open),
+body:has(.home-feature-hero) .site-header:has(.main-nav.is-open) {
+  z-index: 40;
 }
 
 body:has(.page-intro) .header-inner,
@@ -5877,7 +5902,7 @@ body:has(.home-grand) .site-header {
 .home-benefits {
   width: 100%;
   margin: -38px 0 0;
-  padding: 0 max(36px, calc((100vw - 1200px) / 2));
+  padding: 0 max(36px, calc((100vw - 2040px) / 2));
   background: #7e1835;
   box-shadow: none;
 }
@@ -5919,8 +5944,8 @@ body:has(.home-grand) .site-header {
 
 .home-section-nav {
   width: 100%;
-  padding-right: max(36px, calc((100vw - 1200px) / 2));
-  padding-left: max(36px, calc((100vw - 1200px) / 2));
+  padding-right: max(36px, calc((100vw - 2040px) / 2));
+  padding-left: max(36px, calc((100vw - 2040px) / 2));
   border-color: rgb(255 255 255 / 28%);
   background: #7e1835;
 }
@@ -6005,7 +6030,7 @@ body:has(.home-grand) .site-header {
 
 .home-opportunity-copy h3 {
   color: #fff;
-  font-size: clamp(22px, 2.4vw, 30px);
+  font-size: clamp(24px, 2.4vw, 34px);
 }
 
 .home-opportunity-copy p {

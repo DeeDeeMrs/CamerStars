@@ -34,6 +34,7 @@ The site preserves the source paths:
 - `/onboarding-1`
 - `/partnership-application`
 - `/privacy`
+- `/become-a-webcam-model/{country}` — review-only drafts for the 20 target countries; excluded from the sitemap and marked `noindex,nofollow`
 
 ## Contact CamerStars
 
