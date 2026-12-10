@@ -3,8 +3,9 @@
 ## Technical SEO
 
 - Preserved the current public route names; `/home` permanently redirects to `/`.
-- Added unique English-language titles, descriptions, canonical URLs, Open Graph metadata, and Twitter card metadata to each primary route.
-- The current `/sitemap.xml` contains seven public routes. Country-specific drafts are excluded until their local terms are confirmed.
+- Added route-specific titles, descriptions, canonical URLs, Open Graph metadata, and Twitter card metadata to primary routes.
+- Added an English/Spanish alternate for the jobs page, with reciprocal language metadata and a translated WhatsApp path.
+- The current `/sitemap.xml` contains the public routes and the English/Spanish jobs alternate. Country-specific drafts are excluded until their local terms are confirmed.
 - Generated `/robots.txt`, allowing public pages and pointing to the sitemap.
 - Added Organization JSON-LD with only public identity and contact information present in the source.
 - Added FAQPage JSON-LD to homepage and franchise FAQ content.
@@ -19,7 +20,8 @@
 | `/` | Webcam Modeling Agency & Model Opportunities | Work-from-home and studio opportunities, roles, support, application, partnership |
 | `/about-us` | About CamerStars | Training, support, arrangements, commission terms, privacy options |
 | `/work-from-home` | Work From Home as a Webcam Model | Work details, internet/equipment, privacy, verification, requirements |
-| `/jobs` | Webcam Model Jobs and Remote Roles | Model, creator, recruiter, streamer, and chatter roles |
+| `/jobs` | Webcam Model Jobs in South Africa, Philippines, US, and UK | Webcam-model roles for adults in confirmed recruiting markets |
+| `/es/jobs` | Empleo de modelo webcam para adultos | Spanish version of open roles for confirmed recruiting markets |
 | `/apply-now` | Apply for a Webcam Model or Remote Role | WhatsApp contact for role discussions |
 | `/partnership` | Affiliate Webcam Studio Partnership | Affiliate and studio discussion |
 | `/onboarding-1` | CamerStars Onboarding Information | Prior onboarding fields and request for secure intake |

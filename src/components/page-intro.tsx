@@ -7,18 +7,20 @@ export function PageIntro({
   title,
   description,
   image,
+  homeLabel = "Home",
 }: {
   eyebrow: string;
   title: string;
   description: string;
   image?: { src: string; alt: string; position?: string };
+  homeLabel?: string;
 }) {
   return (
     <section className={image ? "page-intro page-intro-image" : "page-intro page-intro-text"}>
       <div aria-hidden="true" className="page-intro-shade" />
       <div className="page-intro-copy">
         <div className="breadcrumbs">
-          <Link href="/">Home</Link>
+          <Link href="/">{homeLabel}</Link>
           <span aria-hidden="true">/</span>
           <span>{eyebrow}</span>
         </div>

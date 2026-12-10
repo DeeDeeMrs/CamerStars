@@ -1,13 +1,22 @@
 import { Callout, PageIntro } from "@/components/page-intro";
 import { WhatsAppLink } from "@/components/whatsapp-link";
+import Link from "next/link";
 import { pageMetadata } from "@/lib/metadata";
 import { whatsappHref } from "@/lib/whatsapp";
 
-export const metadata = pageMetadata(
-  "Webcam Model Jobs & Remote Careers",
-  "Explore CamerStars openings for webcam models, content creators, remote recruiters, TikTok marketing streamers, and chatters. Roles are for adults 18+.",
-  "/jobs",
-);
+const languages = { en: "/jobs", es: "/es/jobs" };
+
+export const metadata = {
+  ...pageMetadata(
+    "Webcam Model Jobs | South Africa, Philippines, US & UK",
+    "Explore webcam model jobs for adults 18+ in the United States, United Kingdom, South Africa, and the Philippines. Review requirements and ask CamerStars about options for your location.",
+    "/jobs",
+  ),
+  alternates: {
+    canonical: "/jobs",
+    languages,
+  },
+};
 
 const roles = [
   {
@@ -75,10 +84,10 @@ export default function JobsPage() {
   return (
     <main id="main-content">
       <PageIntro
-        description="A place for people with different strengths—from on-camera talent to content, community, and recruitment."
+        description="CamerStars currently accepts webcam-model applicants from the US, UK, South Africa, and the Philippines. Review the roles and message us on WhatsApp to confirm options and terms for your location."
         eyebrow="Careers at CamerStars"
         image={{ src: "/portrait-studio-editorial.jpg", alt: "Blonde woman in a tailored black suit in a studio portrait", position: "center top" }}
-        title="Bring your talent. Find your next role."
+        title="Webcam model jobs for adults 18+."
       />
       <section className="content-section">
         <div className="content-wrap">
@@ -87,6 +96,7 @@ export default function JobsPage() {
           <p>
             Every opportunity is for adults aged 18 or over. Review the requirements for each role.
           </p>
+          <p><Link href="/es/jobs">Leer en español</Link></p>
           {roles.map((role, index) => (
             <article className="job-card" key={role.title}>
               <div>
